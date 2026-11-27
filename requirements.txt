@@ -1,0 +1,7 @@
+streamlit
+pymupdf
+python-dotenv
+google-genai
+scikit-learn
+pandas
+numpystreamlit run app.py

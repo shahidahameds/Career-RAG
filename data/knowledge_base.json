@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "category": "career",
+    "title": "AI Engineer Career",
+    "content": "AI Engineers develop artificial intelligence applications. Required skills include Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, NLP, FastAPI and cloud deployment. AI Engineers work on intelligent systems, predictive models, recommendation systems and generative AI applications."
+  },
+  {
+    "id": 2,
+    "category": "career",
+    "title": "Data Scientist Career",
+    "content": "Data Scientists analyze large datasets and build predictive models. Required skills include Python, SQL, Statistics, Machine Learning, Pandas, NumPy and data visualization. They perform exploratory data analysis, feature engineering, model development and evaluation."
+  },
+  {
+    "id": 3,
+    "category": "career",
+    "title": "Data Analyst Career",
+    "content": "Data Analysts analyze business data and generate insights. Required skills include SQL, Excel, Python, Power BI, Tableau and Statistics. They create dashboards, reports, visualizations and business performance analyses."
+  },
+  {
+    "id": 4,
+    "category": "learning",
+    "title": "Machine Learning Roadmap",
+    "content": "Start with Python, NumPy, Pandas and Statistics. Learn supervised learning, unsupervised learning, regression, classification, clustering, Random Forest, Decision Trees, Logistic Regression and model evaluation. Practice using real-world datasets and learn feature engineering, cross validation and hyperparameter tuning."
+  },
+  {
+    "id": 5,
+    "category": "learning",
+    "title": "Deep Learning Roadmap",
+    "content": "Learn neural networks, activation functions, backpropagation, optimization algorithms and loss functions. Study CNNs, RNNs, LSTMs and Transformers. Practice using TensorFlow and PyTorch. Build image classification, object detection and natural language processing projects."
+  },
+  {
+    "id": 6,
+    "category": "interview",
+    "title": "Python Interview Questions",
+    "content": "Python interviews cover data types, variables, lists, tuples, dictionaries, sets, loops, functions, OOP, inheritance, polymorphism, exception handling, decorators, generators, iterators and file handling."
+  },
+  {
+    "id": 7,
+    "category": "interview",
+    "title": "Machine Learning Interview Questions",
+    "content": "Machine Learning interviews cover overfitting, underfitting, bias variance tradeoff, cross validation, Random Forest, XGBoost, Logistic Regression, classification, regression, precision, recall, F1 score and confusion matrices."
+  },
+  {
+    "id": 8,
+    "category": "learning",
+    "title": "RAG Learning Roadmap",
+    "content": "Learn Large Language Models, embeddings, vector databases, semantic search, document chunking, retrieval, prompt engineering and context augmentation. Understand how retrieval augmented generation combines external knowledge retrieval with language model generation."
+  },
+  {
+    "id": 9,
+    "category": "learning",
+    "title": "Python Skill Improvement Roadmap",
+    "content": "To improve Python skills, practice variables, data types, operators, conditional statements, loops, functions, lists, tuples, dictionaries and sets. Learn object-oriented programming, inheritance, polymorphism, exception handling, file handling, modules and packages. Solve coding problems regularly. Build practical projects such as calculators, automation scripts, expense trackers, web applications and APIs. Learn debugging and read Python documentation."
+  },
+  {
+    "id": 10,
+    "category": "learning",
+    "title": "Python Project Roadmap",
+    "content": "Python beginners can build a calculator, to-do list, expense tracker, password generator and file organizer. Intermediate developers can build weather applications, web scrapers, automation tools, REST APIs and database applications. Advanced developers can build machine learning systems, recommendation engines, AI chatbots, RAG applications and computer vision systems."
+  },
+  {
+    "id": 11,
+    "category": "learning",
+    "title": "Python Libraries and Frameworks",
+    "content": "Important Python libraries include NumPy for numerical computing, Pandas for data manipulation, Matplotlib for visualization, Scikit-learn for machine learning, TensorFlow and PyTorch for deep learning, OpenCV for computer vision, Flask and FastAPI for backend development, and Streamlit for interactive data applications."
+  },
+  {
+    "id": 12,
+    "category": "career",
+    "title": "Machine Learning Engineer Career",
+    "content": "Machine Learning Engineers develop, train, evaluate and deploy machine learning models. Important skills include Python, SQL, Statistics, Scikit-learn, TensorFlow, PyTorch, feature engineering, model evaluation, Docker, Git and cloud platforms. They work on predictive analytics, recommendation systems and intelligent automation."
+  },
+  {
+    "id": 13,
+    "category": "career",
+    "title": "Generative AI Engineer Career",
+    "content": "Generative AI Engineers develop applications using Large Language Models and generative AI technologies. Important skills include Python, LLMs, prompt engineering, embeddings, vector databases, RAG, LangChain, APIs and model evaluation. They build AI assistants, chatbots, document question-answering systems and intelligent automation applications."
+  },
+  {
+    "id": 14,
+    "category": "interview",
+    "title": "SQL Interview Preparation",
+    "content": "SQL interviews cover SELECT, INSERT, UPDATE, DELETE, WHERE, GROUP BY, ORDER BY, HAVING, JOIN operations, subqueries, aggregate functions, primary keys, foreign keys, indexes, normalization and window functions. Practice database queries using real-world datasets."
+  },
+  {
+    "id": 15,
+    "category": "learning",
+    "title": "Practical Career Skill Development",
+    "content": "Develop technical skills through consistent practice, practical projects, internships, coding challenges and open-source contributions. Build a portfolio using GitHub. Learn communication, teamwork, problem-solving and technical documentation. Prepare a professional resume and practice explaining projects during interviews."
+  }
+]
